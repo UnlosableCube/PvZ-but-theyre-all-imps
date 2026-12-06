@@ -74,6 +74,7 @@ class PvzpParticleSystem;
 class Zombie : public GameObject
 {
 public:
+    bool mHasLaunchedTinyImp = false;
 	enum
 	{
 		ZOMBIE_WAVE_DEBUG = -1,
