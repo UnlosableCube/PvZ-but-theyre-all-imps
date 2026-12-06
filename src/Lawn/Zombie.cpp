@@ -6747,6 +6747,11 @@ void Zombie::StartEating()
 			ShowDoorArms(false);
 		}
 	}
+	    // === CUSTOM MOD: Imp Chewing Speed ===
+    if (mZombieType != ZOMBIE_PAIL && mZombieType != ZOMBIE_FOOTBALL)
+    {
+        mAnimRate = 24.0f;
+    }
 }
 
 void Zombie::StartWalkAnim(int theBlendTime)
